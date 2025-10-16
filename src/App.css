@@ -1,0 +1,91 @@
+.main{
+  background-color: rgba(11, 36, 52, 1);
+  padding: 40px;
+  height: 100vh;
+}
+.main .container{
+  background-color: rgba(245, 245, 245, 1);
+  height: 100%;
+  width: 100%;
+  max-width: 800px;
+  max-height: 800px;
+  border: none;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.main .container div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.main .container div h3{
+  font-weight: 700;
+  font-size: 3rem;
+  letter-spacing: -1px;
+  color:rgba(43, 40, 58, 1);
+  margin-bottom: 20px;
+}
+
+.main .container div p{
+  font-family: inter;
+  font-weight: 400;
+  font-size: 1.2rem;
+  letter-spacing: -1px;
+  color:rgba(74, 78, 116, 1);
+  max-width: 25rem;
+  text-align: center;
+  padding: 5px 10px;
+}
+.main .container .dices-container{
+  width: 60%;
+
+  display: grid;
+  grid-template-columns:  repeat(5,minmax(30px,1fr));
+  grid-template-rows: auto auto;
+  margin: 0 auto;
+  
+  gap: 20px 10px;
+  
+}
+.main .container .dices-container .die{
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  background-color: #fff;
+  font-family: karla,Inter;
+  font-weight: 700;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0px 2px 2px 0px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+.clicked{
+  transform: scale(0.9);
+  transition: all 0.2s ease;
+}
+.unclicked{
+  transform: scale(1);
+}
+
+button.rolle-btn{
+  cursor: pointer;
+  padding: 10px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: karla;
+  border: none;
+  border-radius: 5px;
+  color:white;
+  background-color: rgba(80, 53, 255, 1);
+}
+button.rolle-btn:hover{
+  background-color: rgba(80, 53, 255, 0.8);
+}
+button.rolle-btn:focus{
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
